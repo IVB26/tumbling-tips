@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { Linking, Pressable, ScrollView, Text, View } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useColors } from '../ThemeContext';
 import { fonts } from '../theme';
 import { useAuth } from '../AuthContext';
 import { api } from '../api';
-import { LINKS } from '../config';
 import LoginForm from '../components/LoginForm';
+import { LegalLinksList } from '../components/LegalLinks';
 import AthleteForm from '../components/AthleteForm';
 
 export default function AccountScreen() {
@@ -53,11 +53,7 @@ export default function AccountScreen() {
           </View>
         </>
       )}
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: 16, rowGap: 8, marginTop: 8 }}>
-        {([['Support', LINKS.support], ['Challenge rules', LINKS.rules], ['Privacy Policy', LINKS.privacy], ['Terms of Use', LINKS.terms]] as const).map(([label, url]) => (
-          <Text key={label} accessibilityRole="link" onPress={() => Linking.openURL(url)} style={{ color: c.pinkDeep, fontFamily: fonts.bodyBold, fontSize: 13, textDecorationLine: 'underline' }}>{label}</Text>
-        ))}
-      </View>
+      <LegalLinksList />
     </ScrollView>
   );
 }

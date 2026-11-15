@@ -40,11 +40,11 @@
 - **Daily finisher.** After finishing the day, you may do one all-out test, which changes each day: longest handstand hold (1 point per second), most push-ups in 1 minute (2 points per rep), most V-snaps in 1 minute (2 points per rep), and longest plank (1 point every 2 seconds). It can **only be done on its own date**, once. Finisher points are not multiplied.
 - **Limits.** The finisher scores the app accepts have a maximum (for example 600 seconds for a handstand hold, 150 reps in a minute, 1,800 seconds for a plank).
 
-## 4. Winners
+## 4. Final ranking
 
-- Winners are the entrants with the **highest total points** when the Challenge closes.
-- **Ties** go to the entrant with the **higher total finisher points**. If still tied, the entrant who entered **first** wins.
-- Winners will be **announced on 27 December 2026** and contacted by **email at the address on their account**. If a winner does not respond within 14 days, the prize may go to the next entrant.
+- The **final ranking** is decided by **total points** when the Challenge closes. The top places are recognised on the leaderboard.
+- **Ties** go to the entrant with the **higher total finisher points**. If still tied, the entrant who entered **first** ranks higher.
+- The final ranking will be **announced on 27 December 2026**. If an additional prize is announced (see section 5), its winners will be contacted by **email at the address on their account**. If a winner does not respond within 14 days, that prize may go to the next entrant.
 
 ## 5. Prizes
 
