@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { CATALOG, ULT_INCLUDES } from '../data/catalog.ts';
 import { HERO, byId, filterTypes, gridItems, ownsProduct, topicGuides, ultIncluded, ultWorth } from './catalog.ts';
 
-assert.equal(CATALOG.length, 37);
+assert.equal(CATALOG.length, 41);
 assert.equal(new Set(CATALOG.map(p => p.id)).size, CATALOG.length, 'ids are unique');
 for (const p of CATALOG) assert.ok(p.price >= 0 && p.steps.length > 0 && (p.aud === 'parent' || p.aud === 'coach'), p.id);
 
@@ -31,7 +31,7 @@ import { isLevelGuide, levelGuides, levelGroupLabel } from './catalog.ts';
 assert.equal(levelGuides().length, 6);
 assert.ok(levelGuides().every(p => /^Skill Explained: /.test(p.title) && p.price === 2.99));
 assert.ok(topicGuides(true).every(p => !isLevelGuide(p.id)));
-assert.equal(topicGuides(true).length + 1, 14, 'the design shows "14 guides" including the Skill Explained entry');
+assert.equal(topicGuides(true).length + 1, 18, 'the design shows "18 guides" including the Skill Explained entry');
 assert.equal(levelGroupLabel(() => false, true), 'From $2.99');
 assert.equal(levelGroupLabel(id => id === 'se0' || id === 'se3', true), '2/6 owned');
 assert.equal(levelGroupLabel(() => true, true), 'Owned');

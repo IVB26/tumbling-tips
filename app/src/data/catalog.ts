@@ -237,21 +237,21 @@ export const CATALOG: Product[] = [
   "price": 19.99,
   "fig": "cartwheel",
   "tint": 1,
-  "dur": "5 resources",
+  "dur": "6 resources",
   "age": "All ages",
   "level": "For parents",
-  "desc": "5 parent resources in one guide. Worth $26.95 bought separately, so you save $6.96.",
+  "desc": "6 parent resources in one guide. Worth $30.94 bought separately, so you save $10.95.",
   "list": "What's inside",
   "steps": [
    [
-    "Rest, Recovery and Growing Bodies",
-    "Why rest matters, how growth spurts affect skills, and when to talk to the coach.",
-    "$5.99"
+    "Skill Vocabulary",
+    "Plain-English explanations of the words and coaching cues your child hears in the gym.",
+    "$3.99"
    ],
    [
-    "Understanding Levels and Moving Up",
-    "What each level means, how coaches decide when to move a child up, and why some skills take longer.",
-    "$5.99"
+    "Common Corrections",
+    "What a correction means and why it matters.",
+    "$3.99"
    ],
    [
     "The Progression Map",
@@ -259,9 +259,14 @@ export const CATALOG: Product[] = [
     "$4.99"
    ],
    [
-    "Questions for the Coach",
-    "How to understand your child's current training focus, and what to ask.",
-    "$3.99"
+    "Understanding Levels and Moving Up",
+    "What each level means, how coaches decide when to move a child up, and why some skills take longer.",
+    "$5.99"
+   ],
+   [
+    "Rest, Recovery and Growing Bodies",
+    "Why rest matters, how growth spurts affect skills, and when to talk to the coach.",
+    "$5.99"
    ],
    [
     "Understanding Judging",
@@ -542,27 +547,27 @@ export const CATALOG: Product[] = [
   "dur": "4 sections",
   "age": "All ages",
   "level": "For parents",
-  "desc": "Plain-English explanations of the coaching cues your child hears.",
+  "desc": "Plain-English explanations of the words and coaching cues your child hears in the gym.",
   "list": "Sections",
   "steps": [
    [
-    "Body shapes",
-    "Hollow, arch, tuck, pike and straddle",
+    "Body shapes and positions",
+    "Hollow, arch, tuck, pike, straddle and lunge",
     ""
    ],
    [
-    "Movement cues",
-    "Block, punch, snap down and rebound",
+    "Skill phases and mechanics",
+    "Hurdle, punch, block, snap down, set and rebound",
     ""
    ],
    [
-    "Landing cues",
-    "Stick it, chest up, arms up",
+    "Technique and execution",
+    "Tight body, straight arms, pointed toes and sticking the landing",
     ""
    ],
    [
-    "Gym words",
-    "Spot, drill, progression and set",
+    "Tumbling combinations and connecting",
+    "Linking skills into passes, rhythm and speed between skills",
     ""
    ]
   ]
@@ -1025,6 +1030,165 @@ export const CATALOG: Product[] = [
    [
     "Reading the score sheet",
     "What each number means",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "g17",
+  "aud": "parent",
+  "type": "Guide",
+  "title": "Choosing the Right Class",
+  "price": 4.99,
+  "fig": "mat",
+  "tint": 1,
+  "dur": "6 sections",
+  "age": "All ages",
+  "level": "For parents",
+  "desc": "What a good tumbling class looks like, and how to tell if it is the right one for your child.",
+  "list": "Sections",
+  "steps": [
+   [
+    "Perfection over progression",
+    "Why good classes perfect the basics before moving on",
+    ""
+   ],
+   [
+    "The right level",
+    "Matching the class to your child's skills, not their age",
+    ""
+   ],
+   [
+    "What a good class looks like",
+    "Warm-up, drills, conditioning and skills",
+    ""
+   ],
+   [
+    "Safe progressions",
+    "Drills and stages before the full skill",
+    ""
+   ],
+   [
+    "How the coach gives feedback",
+    "Clear corrections and plenty of encouragement",
+    ""
+   ],
+   [
+    "Signs it's a good fit",
+    "Happy, challenged and improving",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "g19",
+  "aud": "parent",
+  "type": "Guide",
+  "title": "Setting Goals Together",
+  "price": 3.99,
+  "fig": "ladder",
+  "tint": 3,
+  "dur": "4 sections",
+  "age": "All ages",
+  "level": "For parents",
+  "desc": "Help your child set goals they own, and keep them motivated through the season.",
+  "list": "Sections",
+  "steps": [
+   [
+    "Big goals and small steps",
+    "Breaking a skill into milestones",
+    ""
+   ],
+   [
+    "Effort goals",
+    "Goals they control, like practising stretches",
+    ""
+   ],
+   [
+    "Checking in",
+    "How often to talk about goals",
+    ""
+   ],
+   [
+    "When goals change",
+    "Adjusting without feeling like failure",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "g21",
+  "aud": "parent",
+  "type": "Guide",
+  "title": "Aches, Niggles and When to Get Checked",
+  "price": 4.99,
+  "fig": "bridge",
+  "tint": 1,
+  "dur": "4 sections",
+  "age": "All ages",
+  "level": "For parents",
+  "desc": "The common aches tumblers get, and the signs that mean it is time to see a doctor or physio.",
+  "list": "Sections",
+  "steps": [
+   [
+    "Normal training soreness",
+    "What usually settles in a day or two",
+    ""
+   ],
+   [
+    "Wrists, backs and ankles",
+    "The areas tumblers most often feel",
+    ""
+   ],
+   [
+    "When to get checked",
+    "Pain that lasts, swelling, or pain at rest",
+    ""
+   ],
+   [
+    "Coming back after a break",
+    "Easing back in safely with the coach",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "g22",
+  "aud": "parent",
+  "type": "Guide",
+  "title": "Helpful Equipment for Home",
+  "price": 3.99,
+  "fig": "mat",
+  "tint": 2,
+  "dur": "5 sections",
+  "age": "All ages",
+  "level": "For parents",
+  "desc": "The equipment that makes safe practice at home easier, and what you can skip.",
+  "list": "Sections",
+  "steps": [
+   [
+    "Mats",
+    "Folding mats, crash mats and what thickness to choose",
+    ""
+   ],
+   [
+    "Wedges and cheese mats",
+    "For rolls, walkovers and handspring drills",
+    ""
+   ],
+   [
+    "Balance and handstand aids",
+    "Beams, handstand blocks and wall space",
+    ""
+   ],
+   [
+    "Stretching and strength kit",
+    "Resistance bands, yoga blocks and parallettes",
+    ""
+   ],
+   [
+    "What to skip",
+    "Kit that is best left to the gym",
     ""
    ]
   ]
@@ -1502,4 +1666,4 @@ export const CATALOG: Product[] = [
  }
 ];
 /** Products bundled inside The Ultimate Parent's Guide (g1). */
-export const ULT_INCLUDES = ["g7","g6","g8","g9","g10"];
+export const ULT_INCLUDES = ["g13","g14","g8","g6","g7","g10"];
