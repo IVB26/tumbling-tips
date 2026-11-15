@@ -29,4 +29,10 @@ assert.equal(run({ EAS_BUILD_PROFILE: 'production', ...good, EXPO_PUBLIC_SUPPORT
 const eas = JSON.parse(readFileSync('eas.json', 'utf8')), pkg = JSON.parse(readFileSync('package.json', 'utf8'));
 for (const v of Object.keys(good)) assert.ok(v in eas.build.production.env, `eas.json production profile defines ${v}`);
 assert.equal(pkg.scripts['eas-build-pre-install'], 'node scripts/check-release.js');
+// ...and the real settings in eas.json pass the pre-build check, so a production build is not blocked
+const real = run({ EAS_BUILD_PROFILE: 'production', ...eas.build.production.env });
+assert.equal(real.status, 0, 'eas.json production links pass the release check: ' + real.stderr);
+// the by-hand command reads eas.json, and complains if a link in it is still a placeholder
+assert.equal(spawnSync('node', ['scripts/check-release.js', '--from-eas-json'], { env: { PATH: process.env.PATH ?? '' }, encoding: 'utf8' }).status, 0, 'npm run check-release passes with the real links');
+assert.equal(pkg.scripts['check-release'], 'node scripts/check-release.js --from-eas-json');
 console.log('legal links and release check: all tests passed');
