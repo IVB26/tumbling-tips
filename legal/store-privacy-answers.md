@@ -17,7 +17,7 @@ These match what the app does today (checked against the code). **Re-check each 
 
 Everything else (location, contacts, photos, browsing history, purchases, diagnostics, advertising data, sensitive info): **not collected.**
 
-**Privacy Policy URL:** [[PUBLIC LINK TO THE PRIVACY POLICY]]
+**Privacy Policy URL:** https://www.tumbletips.com/privacy-policy/
 
 ## Google Play: Data safety form
 
@@ -32,8 +32,8 @@ Everything else (location, contacts, photos, browsing history, purchases, diagno
 | **Other in-app activity** (points, streaks) | Yes | No | Required to join the Challenge | App functionality |
 
 - **Is all user data encrypted in transit?** Yes (the app only talks to the server over HTTPS).
-- **Can users request that their data be deleted?** Yes. In the app (Account → Delete my account) **and** by emailing [[CONTACT EMAIL]].
-- **Account deletion web link:** Google requires a **public web page** that explains how to delete an account and data. [[WEB LINK, for example the section "Your choices and rights" of the published privacy policy]]
+- **Can users request that their data be deleted?** Yes. In the app (Account → Delete my account) **and** by emailing support@tumbletips.com.
+- **Account deletion web link:** Google requires a **public web page** that explains how to delete an account and data. https://www.tumbletips.com/delete-account/
 - **Follows the Families Policy?** See the note on audience below.
 
 ## Audience and age rating

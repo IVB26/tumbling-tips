@@ -2,9 +2,7 @@
 
 **Tayah's Tumble Tips**
 
-*DRAFT. Items in [[double square brackets]] must be filled in or confirmed before this is published. The prizes below come from the app's design and must match what you can actually deliver. Have a lawyer check whether any permit applies to your prizes.*
-
-**Promoter:** [[BUSINESS NAME]] (ABN [[ABN]]), [[POSTAL ADDRESS]], Australia. Contact: [[CONTACT EMAIL]].
+**Promoter:** Tayah's Tumble Tips, Queensland, Australia. Contact: support@tumbletips.com.
 
 **This competition is not sponsored, endorsed or run by Apple Inc. or Google LLC.** Apple and Google have no involvement in it.
 
@@ -46,24 +44,14 @@
 
 - Winners are the entrants with the **highest total points** when the Challenge closes.
 - **Ties** go to the entrant with the **higher total finisher points**. If still tied, the entrant who entered **first** wins.
-- Winners will be **announced on 27 December 2026** and contacted by **email at the address on their account**. If a winner does not respond within [[CLAIM PERIOD, for example 14 days]], the prize may go to the next entrant.
+- Winners will be **announced on 27 December 2026** and contacted by **email at the address on their account**. If a winner does not respond within 14 days, the prize may go to the next entrant.
 
 ## 5. Prizes
 
-*[[CONFIRM EVERY PRIZE BELOW BEFORE PUBLISHING, AND HOW EACH WILL BE DELIVERED]]*
-
-**Competition prizes**
-- **1st place:** [[$50 Tayah's Tumble Tips voucher]]
-- **2nd place:** [[$25 Tayah's Tumble Tips voucher]]
-- **3rd place:** [[20% off Tayah's Tumble Tips]]
-
-[[HOW VOUCHERS ARE REDEEMED, AND WHEN. They cannot be used inside the app until paid content is available.]]
-
-**Milestone prizes** (for finishing a particular day)
+**Milestone prize**
 - **Day 6:** Elf Strength badge (a pink star shown next to the name on the leaderboard).
-- **Day 12:** [[Free skill: Straddle to Handstand (breakdown, drills and tips)]]
-- **Day 18:** [[Personal video feedback from Tayah on a clip of any skill]]
-- **Day 24:** [[A free skill breakdown video of your choice]]
+
+**Other prizes.** Any further prizes (for example for the top places or for finishing later milestones) will be announced in the app and added to these rules before they apply. Until then, the Elf Strength badge is the only prize.
 
 Prizes are not exchangeable for cash. The promoter may replace a prize with one of similar value if it becomes unavailable.
 
@@ -79,9 +67,9 @@ Prizes are not exchangeable for cash. The promoter may replace a prize with one 
 
 ## 8. Privacy
 
-How we handle personal information is explained in our Privacy Policy: [[LINK TO PRIVACY POLICY]]. Winners may be named on the leaderboard by first name and last initial only.
+How we handle personal information is explained in our [Privacy Policy](https://www.tumbletips.com/privacy-policy/). Winners may be named on the leaderboard by first name and last initial only.
 
 ## 9. General
 
 - The promoter can change, pause or end the Challenge if something outside its control makes it unfair or unsafe, and will tell entrants in the app.
-- These rules are governed by the laws of [[STATE, for example New South Wales]], Australia.
+- These rules are governed by the laws of Queensland, Australia.

@@ -17,7 +17,7 @@ type Ctx = {
   deleteAccount: () => Promise<void>;
 };
 const C = createContext<Ctx | null>(null);
-export const CONSENT_VERSION = 'draft-1'; // bump when the terms/privacy policy change
+export const CONSENT_VERSION = '2026-11-15'; // bump when the terms/privacy policy change
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [status, setStatus] = useState<Ctx['status']>('loading');

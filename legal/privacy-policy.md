@@ -2,17 +2,15 @@
 
 **Tayah's Tumble Tips** (the app)
 
-*DRAFT. Items in [[double square brackets]] must be filled in or confirmed before this is published. Have a lawyer review it, because it covers children's information.*
-
-**Effective date:** [[EFFECTIVE DATE]]
+**Effective date:** 15 November 2026
 
 ---
 
 ## 1. Who we are
 
-The app is run by **[[BUSINESS NAME]]** (ABN [[ABN, if you have one]]), of [[POSTAL ADDRESS]], Australia ("we", "us").
+The app is run by **Tayah's Tumble Tips**, Queensland, Australia ("we", "us").
 
-You can contact us about privacy at **[[CONTACT EMAIL]]**.
+You can contact us about privacy at **support@tumbletips.com**.
 
 ## 2. Who the app is for
 
@@ -53,9 +51,7 @@ We do not sell your information. We do not send marketing emails unless you agre
 
 - **Other app users (the leaderboard).** Signed-in users can see, for each entrant on the leaderboard: the **first name and last initial, points, streak and a badge** if earned. They cannot see anyone's email, profile or day-by-day activity.
 - **Our administrators**, to run the Challenge and review flagged scores.
-- **Service providers** who help us run the app, under our instructions:
-  - **Railway** hosts our server and database.
-  - **Resend** delivers our sign-in emails, so it handles your email address and the email we send you.
+- **Service providers** who help us run the app, under our instructions: **Railway** hosts our server and database, and **Resend** delivers our sign-in emails, so it handles your email address and the email we send you.
 - **Apple and Google**, through their app stores, handle the download of the app under their own privacy policies. We receive no personal information from them.
 - **Where the law requires it**, for example a court order.
 
@@ -67,8 +63,8 @@ Our server is hosted by Railway in the **United States** (San Francisco region).
 
 - **Sign-in codes** (kept only as a one-way scrambled value, together with your email) are deleted when they expire, within about an hour. If you never finish signing in, we do not keep your email.
 - **Sign-in tokens** are deleted when they expire (90 days) or when you sign out.
-- **Your account, your athletes and their Challenge activity** are kept until you delete them, or for [[RETENTION PERIOD, for example 12 months after the Challenge ends]], whichever is first.
-- **Backups** of our database may keep deleted information for up to [[BACKUP PERIOD, confirm with your host]].
+- **Your account, your athletes and their Challenge activity** are kept until you delete them, or until **12 months after the Challenge ends** (27 December 2027), whichever is first.
+- **Backups** of our database may keep deleted information for a short time, until those backups are replaced in the normal backup cycle.
 
 ## 9. Your choices and rights
 
@@ -77,12 +73,12 @@ You can do the following **inside the app**, under the **Account** tab:
 - **Delete your account.** This permanently deletes your email, all your athletes and all their scores.
 - **Sign out.**
 
-You can also ask us at **[[CONTACT EMAIL]]** to:
+You can also ask us at **support@tumbletips.com** to:
 - tell you what personal information we hold about you or your child,
 - correct it, or
 - delete it.
 
-We will reply within [[30]] days.
+We will reply within 30 days. For step-by-step instructions, see [How to delete your account](https://www.tumbletips.com/delete-account/).
 
 ## 10. Children's privacy
 
@@ -106,4 +102,4 @@ We may update this policy. If we make a significant change, we will tell you in 
 
 ## 13. Questions and complaints
 
-Contact us first at **[[CONTACT EMAIL]]**. If you are not satisfied, you can complain to the **Office of the Australian Information Commissioner (OAIC)** at www.oaic.gov.au.
+Contact us first at **support@tumbletips.com**. If you are not satisfied, you can complain to the **Office of the Australian Information Commissioner (OAIC)** at [www.oaic.gov.au](https://www.oaic.gov.au).

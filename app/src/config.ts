@@ -15,3 +15,15 @@ export const PURCHASES_ENABLED = process.env.EXPO_PUBLIC_PURCHASES_ENABLED === '
  * See legal/00-READ-ME-FIRST.md. Set EXPO_PUBLIC_PRIZES_CONFIRMED=true in eas.json when you are ready.
  */
 export const PRIZES_CONFIRMED = process.env.EXPO_PUBLIC_PRIZES_CONFIRMED === 'true';
+
+/**
+ * Public web pages (published on tumbletips.com). Set in eas.json; the defaults are the live pages.
+ * The privacy and account-deletion links are also the ones given to Apple and Google.
+ */
+export const LINKS = {
+  privacy: process.env.EXPO_PUBLIC_PRIVACY_URL ?? 'https://www.tumbletips.com/privacy-policy/',
+  terms: process.env.EXPO_PUBLIC_TERMS_URL ?? 'https://www.tumbletips.com/terms/',
+  rules: process.env.EXPO_PUBLIC_RULES_URL ?? 'https://www.tumbletips.com/challenge-rules/',
+  support: process.env.EXPO_PUBLIC_SUPPORT_URL ?? 'https://www.tumbletips.com/support/',
+  deleteAccount: process.env.EXPO_PUBLIC_DELETE_ACCOUNT_URL ?? 'https://www.tumbletips.com/delete-account/',
+};

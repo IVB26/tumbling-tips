@@ -2,11 +2,9 @@
 
 **Tayah's Tumble Tips**
 
-*DRAFT. Items in [[double square brackets]] must be filled in or confirmed before this is published. Have a lawyer review it.*
+**Effective date:** 15 November 2026
 
-**Effective date:** [[EFFECTIVE DATE]]
-
-These terms are an agreement between you and **[[BUSINESS NAME]]** (ABN [[ABN]]) ("we", "us"). By creating an account or using the app you agree to them. Our [Privacy Policy]([[LINK]]) explains how we handle personal information, and the [Challenge Rules]([[LINK]]) apply to the Christmas Strength Challenge.
+These terms are an agreement between you and **Tayah's Tumble Tips** ("we", "us"). By creating an account or using the app you agree to them. Our [Privacy Policy](https://www.tumbletips.com/privacy-policy/) explains how we handle personal information, and the [Challenge Rules](https://www.tumbletips.com/challenge-rules/) apply to the Christmas Strength Challenge.
 
 ## 1. Who can use the app
 You must be **18 or over** to create an account. If a child uses the app, you are their parent or guardian and are responsible for them, for what you enter about them, and for supervising their training.
@@ -24,13 +22,13 @@ The skills, drills, exercises and tips in the app are **general information, not
 - Copy, resell or share the app's content without our permission.
 
 ## 5. Our content
-The app, its videos, guides, drills and designs belong to us or our licensors. We give you a personal, non-transferable licence to use them for your own family's training or, if you are a coach, your own classes. [[Add details for coach use if different.]]
+The app, its videos, guides, drills and designs belong to us or our licensors. We give you a personal, non-transferable licence to use them for your own family's training or, if you are a coach, your own classes.
 
 ## 6. Your content
 Notes you write in the app (such as milestones) stay on your phone and belong to you.
 
 ## 7. Paid content
-Some content will be sold in future. Paid content, prices and refunds will be described in the app and are handled through the Apple App Store or Google Play, under their rules. [[Update this section when purchases are switched on.]]
+Some content will be sold in future. Paid content, prices and refunds will be described in the app and are handled through the Apple App Store or Google Play, under their rules.
 
 ## 8. Changes and ending
 We may change or stop parts of the app. We may suspend or close an account that breaks these terms. You can stop using the app and delete your account at any time.
@@ -42,7 +40,7 @@ Nothing in these terms limits rights you have under the **Australian Consumer La
 These terms are between you and us, not Apple or Google. Apple and Google have no responsibility for the app or its content, and are not responsible for support or claims about it.
 
 ## 11. Governing law
-These terms are governed by the laws of [[STATE, for example New South Wales]], Australia.
+These terms are governed by the laws of Queensland, Australia.
 
 ## 12. Contact
-[[CONTACT EMAIL]]
+Email us at **support@tumbletips.com**, or visit our [Support page](https://www.tumbletips.com/support/).

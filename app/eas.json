@@ -8,19 +8,34 @@
       "developmentClient": true,
       "distribution": "internal",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://tumble-tips-production.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://tumble-tips-production.up.railway.app",
+        "EXPO_PUBLIC_PRIVACY_URL": "https://www.tumbletips.com/privacy-policy/",
+        "EXPO_PUBLIC_TERMS_URL": "https://www.tumbletips.com/terms/",
+        "EXPO_PUBLIC_RULES_URL": "https://www.tumbletips.com/challenge-rules/",
+        "EXPO_PUBLIC_SUPPORT_URL": "https://www.tumbletips.com/support/",
+        "EXPO_PUBLIC_DELETE_ACCOUNT_URL": "https://www.tumbletips.com/delete-account/"
       }
     },
     "preview": {
       "distribution": "internal",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://tumble-tips-production.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://tumble-tips-production.up.railway.app",
+        "EXPO_PUBLIC_PRIVACY_URL": "https://www.tumbletips.com/privacy-policy/",
+        "EXPO_PUBLIC_TERMS_URL": "https://www.tumbletips.com/terms/",
+        "EXPO_PUBLIC_RULES_URL": "https://www.tumbletips.com/challenge-rules/",
+        "EXPO_PUBLIC_SUPPORT_URL": "https://www.tumbletips.com/support/",
+        "EXPO_PUBLIC_DELETE_ACCOUNT_URL": "https://www.tumbletips.com/delete-account/"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://tumble-tips-production.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://tumble-tips-production.up.railway.app",
+        "EXPO_PUBLIC_PRIVACY_URL": "https://www.tumbletips.com/privacy-policy/",
+        "EXPO_PUBLIC_TERMS_URL": "https://www.tumbletips.com/terms/",
+        "EXPO_PUBLIC_RULES_URL": "https://www.tumbletips.com/challenge-rules/",
+        "EXPO_PUBLIC_SUPPORT_URL": "https://www.tumbletips.com/support/",
+        "EXPO_PUBLIC_DELETE_ACCOUNT_URL": "https://www.tumbletips.com/delete-account/"
       }
     }
   },
