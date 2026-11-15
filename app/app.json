@@ -2,6 +2,7 @@
   "expo": {
     "name": "Tayah's Tumble Tips",
     "slug": "tumble-tips",
+    "owner": "tumbletips",
     "scheme": "tumbletips",
     "version": "0.1.0",
     "orientation": "portrait",
@@ -19,6 +20,7 @@
       },
       "predictiveBackGestureEnabled": false
     },
+    "extra": { "eas": { "projectId": "77c1d892-f0cb-4aca-a48b-9ec8e74a3f49" } },
     "web": { "favicon": "./assets/favicon.png", "bundler": "metro" }
   }
 }
