@@ -4,7 +4,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useColors } from '../ThemeContext';
 import { fonts } from '../theme';
 import { useOwned } from '../OwnedContext';
-import { audiencesShown, byId, filterTypes, gridItems, heroFor, levelGroupLabel, levelGuides, topicGuides, ultIncluded, ultWorth, type Product } from '../lib/catalog';
+import { audiencesShown, byId, guideOpens, filterTypes, gridItems, heroFor, levelGroupLabel, levelGuides, topicGuides, ultIncluded, ultWorth, type Product } from '../lib/catalog';
 import { SKILLS, type Skill } from '../data/skills';
 import { money } from '../lib/player';
 import { FULL_CATALOGUE, PURCHASES_ENABLED } from '../config';
@@ -120,7 +120,7 @@ export default function ExploreScreen() {
 
               <View>
                 <View style={s.sec}><Text style={[s.h3, { color: c.ink }]}>Parent guides</Text><Text style={{ color: c.ink2 }}>{topicGuides().length + 1} guides</Text></View>
-                <Pressable onPress={() => setGroup(true)} accessibilityRole="button" accessibilityLabel="Skill Explained" style={[s.row, { borderTopWidth: 0 }]}>
+                <Pressable disabled accessibilityState={{ disabled: true }} onPress={() => setGroup(true)} accessibilityRole="button" accessibilityLabel="Skill Explained" style={[s.row, { borderTopWidth: 0 }]}>
                   <View style={{ width: 56 }}><Thumb fig={levelGuides()[0].fig} tint={levelGuides()[0].tint} /></View>
                   <View style={{ flex: 1 }}>
                     <Text style={{ fontFamily: fonts.bodyBold, fontSize: 14, color: c.ink }}>Skill Explained</Text>
@@ -129,7 +129,7 @@ export default function ExploreScreen() {
                   <Text style={{ fontFamily: fonts.bodyBold, color: c.pinkDeep }}>{levelGroupLabel(owns)}</Text>
                 </Pressable>
                 {topicGuides().map((p, i) => (
-                  <Pressable key={p.id} onPress={() => setOpen(p)} style={[s.row, { borderTopColor: c.line, borderTopWidth: 1 }]}>
+                  <Pressable key={p.id} disabled={!guideOpens(p.id)} accessibilityRole="button" accessibilityState={{ disabled: !guideOpens(p.id) }} onPress={() => setOpen(p)} style={[s.row, { borderTopColor: c.line, borderTopWidth: 1 }]}>
                     <View style={{ width: 56 }}><Thumb fig={p.fig} tint={p.tint} /></View>
                     <View style={{ flex: 1 }}>
                       <Text style={{ fontFamily: fonts.bodyBold, fontSize: 14, color: c.ink }}>{p.title}</Text>

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { CATALOG, ULT_INCLUDES } from '../data/catalog.ts';
-import { HERO, byId, filterTypes, gridItems, ownsProduct, topicGuides, ultIncluded, ultWorth } from './catalog.ts';
+import { HERO, OPEN_GUIDES, byId, guideOpens, filterTypes, gridItems, ownsProduct, topicGuides, ultIncluded, ultWorth } from './catalog.ts';
 
 assert.equal(CATALOG.length, 41);
 assert.equal(new Set(CATALOG.map(p => p.id)).size, CATALOG.length, 'ids are unique');
@@ -37,3 +37,8 @@ assert.equal(levelGroupLabel(id => id === 'se0' || id === 'se3', true), '2/6 own
 assert.equal(levelGroupLabel(() => true, true), 'Owned');
 assert.equal(isLevelGuide('se1'), true); assert.equal(isLevelGuide('s1'), false); assert.equal(isLevelGuide('se10'), false);
 console.log('catalog (skill explained): all tests passed');
+
+// Explore guides list: only the chosen guides open; all of them stay listed
+for (const id of OPEN_GUIDES) assert.ok(byId(id), `open guide ${id} exists`);
+assert.equal(topicGuides(true).length, 17, 'all 17 topic guides stay listed');
+assert.deepEqual(topicGuides(true).filter(p => guideOpens(p.id)).map(p => p.id).sort(), ['g13', 'g14', 'g19', 'g6', 'g8']);
