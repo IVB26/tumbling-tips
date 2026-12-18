@@ -35,6 +35,14 @@ export const isLevelGuide = (id: string) => /^se\d$/.test(id);
 export const levelGuides = () => CATALOG.filter(p => isLevelGuide(p.id));
 /** Guides listed on their own: everything except the Ultimate guide and the level guides (those sit under Skill Explained). */
 export const topicGuides = (full = FULL_CATALOGUE) => CATALOG.filter(p => p.type === 'Guide' && p.id !== 'g1' && !isLevelGuide(p.id) && isVisible(p, full));
+/**
+ * Parent guides that can be opened from the Explore guides list. Every other guide stays listed
+ * but its row does nothing when tapped. Add an id here to open that guide up.
+ * g14 Common Corrections, g8 The Progression Map, g6 Understanding Levels and Moving Up,
+ * g13 Skill Vocabulary, g19 Setting Goals Together, p11 Tumbling Progress Journal.
+ */
+export const OPEN_GUIDES: readonly string[] = ['g14', 'g8', 'g6', 'g13', 'g19', 'p11'];
+export const guideOpens = (id: string) => OPEN_GUIDES.includes(id);
 /** Right-hand label of the Skill Explained row: "From $2.99", "2/6 owned" or "Owned". */
 export function levelGroupLabel(owns: (id: string) => boolean, enabled = PURCHASES_ENABLED): string {
   const lg = levelGuides(), got = lg.filter(p => owns(p.id)).length;
