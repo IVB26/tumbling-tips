@@ -22,6 +22,9 @@ assert.deepEqual(filterTypes('parent', false), ['All', ...new Set(parent.map(p =
 const h = heroFor('parent', false)!;
 assert.equal(CATALOG.find(p => p.id === h.id)!.price, 0); assert.equal(h.eyebrow, 'Free to read');
 assert.equal(heroFor('coach', false), null);
-assert.equal(heroFor('parent', true)!.id, 'p2', 'with the full shop on, the design pick returns');
-assert.equal(gridItems('parent', 'All', true).length > parent.length, true);
+// with the full shop on, the parent grid shows only the products in OPEN_PARENT_PRODUCTS (the Progress Journal)
+assert.deepEqual(gridItems('parent', 'All', true).map(p => p.id), ['p11']);
+assert.deepEqual(filterTypes('parent', true), ['All', 'Printable']);
+assert.equal(heroFor('parent', true)!.id, 'p11', 'the design pick is hidden, so the hero features the journal');
+assert.equal(heroFor('coach', true)!.id, 'c2', 'coaches keep the design pick');
 console.log('first-release content: all tests passed');
