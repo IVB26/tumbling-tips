@@ -20,9 +20,9 @@ export const isVisible = (p: Product, full = FULL_CATALOGUE) => full || p.price 
  * With the full shop on, the only "For parents" products shown in the Explore shop grid. Every other parent
  * product is hidden from the grid (and so cannot be opened from it). Add an id here to show that product again.
  * The first-release "Free tips" grid (full shop off) is not affected.
- * p11 Tumbling Progress Journal.
+ * Empty: the For parents section is hidden. e.g. ['p11'] shows the Tumbling Progress Journal again.
  */
-export const OPEN_PARENT_PRODUCTS: readonly string[] = ['p11'];
+export const OPEN_PARENT_PRODUCTS: readonly string[] = [];
 const inGrid = (p: Product, aud: 'parent' | 'coach', full: boolean) =>
   p.aud === aud && p.type !== 'Guide' && isVisible(p, full) && (!full || aud !== 'parent' || OPEN_PARENT_PRODUCTS.includes(p.id));
 /** Shop grid: everything shown for the audience except guides, which have their own section. */
