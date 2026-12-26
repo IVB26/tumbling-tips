@@ -15,7 +15,9 @@ These match what the app does today (checked against the code). **Re-check each 
 | **Health & Fitness → Fitness** (exercises ticked, finisher scores) | Yes | Yes | App Functionality | No |
 | **User Content → Other User Content** (points, streaks, rank) | Yes | Yes | App Functionality | No |
 
-Everything else (location, contacts, photos, browsing history, purchases, diagnostics, advertising data, sensitive info): **not collected.**
+**Skill videos (camera, microphone, photos):** the app uses them **only on the phone** and never sends them to us, so they are **not** "collected" under Apple's or Google's definitions. Do not tick Photos or Videos, or Audio.
+
+Everything else (location, contacts, photos or videos, audio, browsing history, purchases, diagnostics, advertising data, sensitive info): **not collected.**
 
 **Privacy Policy URL:** https://www.tumbletips.com/privacy-policy/
 

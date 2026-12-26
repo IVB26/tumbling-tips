@@ -25,6 +25,12 @@ The app reads these from the `EXPO_PUBLIC_*_URL` values in `app/eas.json` (see `
 
 Filled in on 15 November 2026: business name Tayah's Tumble Tips (no ABN), contact support@tumbletips.com, Queensland law, data kept until 12 months after the Challenge ends, 14-day prize claim period. The Challenge Rules list only the Elf Strength badge as a prize, matching the app while `PRIZES_CONFIRMED` is off; add the other prizes to the rules page before you switch it on.
 
+## To do before the skill videos are released
+"My Tumble Progress in Videos" uses the camera, microphone and photos. The files here already describe it, but the **live pages do not yet**. Do these together, before the new app version goes out:
+1. Copy the new text from `privacy-policy.md` and `delete-account.md` to the WordPress pages, with a new effective date on the policy (here too).
+2. Set `CONSENT_VERSION` in `app/src/AuthContext.tsx` to that same date.
+3. Re-check both store privacy forms against `store-privacy-answers.md`, and paste the new `app-review-notes.md`.
+
 ## Decisions only you can make
 1. **Can you deliver every prize?** The design promises: $50 and $25 vouchers, 20% off, a free skill unlock (day 12), personal video feedback (day 18) and a free breakdown video (day 24). Today **paid content is switched off**, so vouchers and skill unlocks **cannot be used yet**. Either change the prizes, or say clearly when and how they can be redeemed.
    In the app, everything except the **Elf Strength badge** (day 6) is hidden until you confirm: the prizes list, the prize stars on days 12, 18 and 24, and the competition prizes. To show them, set `EXPO_PUBLIC_PRIZES_CONFIRMED` to `true` in `app/eas.json` (the `PRIZES_CONFIRMED` switch in `app/src/config.ts`).

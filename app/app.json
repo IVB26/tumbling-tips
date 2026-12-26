@@ -18,8 +18,33 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+      ]
     },
+    "plugins": [
+      "expo-video",
+      ["expo-camera", {
+        "cameraPermission": "Film your child's skills so you can look back at their progress. Videos stay on this phone.",
+        "microphonePermission": "Record sound with your skill videos. Videos stay on this phone.",
+        "barcodeScannerEnabled": false
+      }],
+      ["expo-media-library", {
+        "photosPermission": "Choose skill videos you have already filmed.",
+        "savePhotosPermission": "Copy your skill videos to your Photos so you can keep them.",
+        "granularPermissions": []
+      }],
+      ["expo-image-picker", {
+        "photosPermission": "Choose skill videos you have already filmed.",
+        "cameraPermission": "Film your child's skills so you can look back at their progress. Videos stay on this phone.",
+        "microphonePermission": "Record sound with your skill videos. Videos stay on this phone."
+      }]
+    ],
     "extra": { "eas": { "projectId": "77c1d892-f0cb-4aca-a48b-9ec8e74a3f49" } },
     "web": { "favicon": "./assets/favicon.png", "bundler": "metro" }
   }

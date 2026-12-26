@@ -21,7 +21,7 @@ If you can't open the app, email **support@tumbletips.com** from the email addre
 Once deleted, the athletes disappear from the leaderboard straight away. This can't be undone.
 
 ## What is kept
-Nothing is kept on purpose. Copies may remain in our database backups for a short time until those backups are replaced in the normal backup cycle. Notes you wrote in "Celebrate progress" are stored only on your phone; delete the app to remove them.
+Nothing is kept on purpose. Copies may remain in our database backups for a short time until those backups are replaced in the normal backup cycle. Notes you wrote in "Celebrate progress" are stored only on your phone; delete the app to remove them. Videos in "My Tumble Progress in Videos" are also only on your phone: open **Library**, then **Video terms and conditions**, then **Delete all videos**, or delete the app.
 
 ## Only want to remove one child?
 In **Account**, tap **Remove athlete** next to their name. This deletes that athlete and all of their scores, and leaves the rest of your account as it is.

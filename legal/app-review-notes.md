@@ -22,6 +22,7 @@
 
 **Other things you may look for**
 - **Delete account:** Account tab → "Delete my account".
+- **Skill videos (camera, microphone, photos):** Library → "My Tumble Progress in Videos". No sign-in is needed. A parent or guardian agrees to the terms, then films a skill and adds later videos to compare. Videos stay in the app's private storage on the device. They are never uploaded, and there is no sharing between users.
 - **Report a name:** Challenge → Leaderboard → tap the flag next to any other entry.
 - **Competition rules:** Challenge → "How it works" (the full rules are also at the link on the Account tab). The rules state that the competition is not sponsored, endorsed or run by Apple or Google.
 - **Privacy policy, terms and support:** Account tab → About.

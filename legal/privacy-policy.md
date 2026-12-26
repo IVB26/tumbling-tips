@@ -33,10 +33,19 @@ Please **do not enter a child's full name**, a photo, a phone number or any othe
 - **Milestone notes** you write in "Celebrate progress". These never leave your phone.
 - **Which free items you have added** to your library.
 - Your **sign-in token**, kept in your phone's secure storage.
+- **Skill videos** in "My Tumble Progress in Videos", with the skill name, date, stage and any note you add. See below.
+
+### Skill videos
+An adult can film a child's skills, or choose videos already on the phone, to look back on their progress.
+- The videos are kept in the app's private storage **on your phone**. **We never upload them, we cannot see them, and nobody else using the app can see them.** There is no sharing inside the app.
+- The app asks for your **camera** and **microphone** only to film, and only when you use this feature. You can say no to the microphone and film without sound, or say no to both and choose a video you already have.
+- If you tap "Copy to Photos", a copy goes into your phone's own photo library. What happens to that copy depends on your phone's settings (for example iCloud Photos or Google Photos), not on us.
+- On an iPhone, if you have turned on iCloud Backup, your own private backup with Apple may include the app's videos. We have no access to it.
+- You can delete one video or all of them at any time in the app. Deleting the app also deletes them. Copies in your Photos stay until you delete them there.
 
 ## 4. What we do not collect
 
-We do **not** collect or use: your location, contacts, photos, camera, microphone, advertising identifiers or health data. The app has **no advertising**, **no analytics or tracking tools** and **no crash-reporting tools**. We do not track you across other apps or websites.
+We do **not** collect or use: your location, contacts, advertising identifiers or health data. The camera, microphone and photo library are used **only on your phone** for skill videos (section 3), and we never receive those videos. The app has **no advertising**, **no analytics or tracking tools** and **no crash-reporting tools**. We do not track you across other apps or websites.
 
 ## 5. How we use your information
 
@@ -88,7 +97,8 @@ We take children's privacy seriously.
 
 - A **parent or guardian** must create the account and agrees to this policy for their child.
 - We collect only a child's **first name and last initial** and their Challenge activity, and only from the parent or guardian.
-- There is **no chat, comments, photo sharing or direct contact** between users.
+- There is **no chat, comments, photo or video sharing, or direct contact** between users.
+- **Skill videos of a child stay on the parent's phone.** A parent or guardian must agree before the feature opens.
 - Parents can delete a child's information at any time (see section 9).
 - If you believe a child has given us information without a parent's agreement, contact us and we will delete it.
 
