@@ -24,10 +24,10 @@ A free 24-day challenge for young athletes, running 1 to 24 December. Each day b
 Entry is free. No purchase is necessary. A parent or guardian creates the account and adds the athletes. Only a first name and last initial are used.
 
 SKILL BREAKDOWNS
-Step-by-step breakdowns of tumbling skills, from forward rolls and cartwheels up to handsprings and saults. Each skill plays through short clips with the key checkpoints, drills to practise, and tips.
+Step-by-step breakdowns of tumbling skills, from forward rolls and cartwheels up to handsprings and saults. Each skill plays through short step-by-step clips with the key checkpoint for each step.
 
 TIPS FOR PARENTS
-Plain-English advice for tumbling parents, including how to set up a safe practice space at home.
+Plain-English help for tumbling parents: what a skill or a coach's correction means, how to support your child, a place to record milestones, and how to set up a safe practice space at home.
 
 BUILT FOR FAMILIES
 - Accounts are for parents and guardians. Children do not have their own accounts.
